@@ -10,6 +10,7 @@
 *.userprefs
 
 mono_crash.*
+
 # Build results
 
 [Dd]ebug/
